@@ -1,0 +1,264 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #fdf2f8;
+  font-size: 18px;
+  color: #2d3436;
+  line-height: 1.6;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: 700;
+  color: #e84393;
+  text-align: center;
+}
+
+.pagaraph {
+  text-align: center;
+  max-width: 65ch;
+  color: #636e72;
+  font-size: 18px;
+}
+
+header {
+  margin: 50px auto;
+  max-width: 1200px;
+  padding: 0 24px;
+  display: flex;
+  gap: 40px;
+  color: #636e72;
+}
+
+header h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #6c5ce7;
+}
+
+.header__img {
+  width: 150px;
+  height: 150px;
+}
+
+.header__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heart {
+  mask: url(#heartMask);
+  -webkit-mask: url(#heartMask);
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+}
+
+.column-left {
+  display: flex;
+  flex: 1;
+  gap: 24px;
+  align-items: center;
+}
+
+.content-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.column-right {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: end;
+  gap: 8px;
+}
+
+.column-right span {
+  color: #e0568a;
+  font-weight: 600;
+}
+
+/* About me */
+.aboutMe {
+  margin: 50px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1660px;
+}
+
+.aboutMe .container {
+  width: 70%;
+  padding: 56px;
+  background-color: rgba(108, 92, 231, 0.08);
+  border-radius: 32px;
+}
+
+.aboutMe .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  background-color: white;
+  border-radius: 32px;
+  padding: 56px 20px;
+}
+
+/* .aboutMe .content h1 {
+  color: #2d2a6e;
+}*/
+
+.aboutMe .content p {
+  color: #636e72;
+  font-size: 18px;
+}
+
+/* My school dream */
+.skills {
+  padding: 40px;
+}
+
+.skills .title {
+  margin-bottom: 60px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.small {
+  width: 30%;
+  height: 200px;
+}
+
+.small img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.large {
+  width: 70%;
+  height: 200px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border: none;
+  background-color: white;
+}
+
+.large h3 {
+  color: #6c5ce7;
+  font-size: 22px;
+}
+
+.large p {
+  color: #636e72;
+}
+
+/* Hobbies */
+.hobbies .container {
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.hobbies .header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.card-container {
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  border-radius: 20px;
+  background: white;
+  overflow: hidden;
+}
+
+.card .img {
+  background: hsla(234, 56%, 51%, 0.1);
+  padding: 28px;
+  border-start-start-radius: 4px;
+}
+
+.card .img img {
+  width: 284px;
+  height: 284px;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+.card .content {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 28px 32px;
+  gap: 4px;
+}
+
+.card .content h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #e84393;
+}
+
+/* Footer */
+footer {
+  margin-top: 80px;
+  padding: 10px;
+  text-align: center;
+  color: white;
+  background-color: #e84393;
+}
+footer h2 {
+  font-size: 32px;
+}
+
+footer p {
+  font-size: 18px;
+  color: #f1f1f1;
+}
+
+footer span {
+  color: #ffeaa7;
+  font-weight: 600;
+}
+
+footer .copyright {
+  font-size: 14px;
+  color: #dfe6e9;
+}
